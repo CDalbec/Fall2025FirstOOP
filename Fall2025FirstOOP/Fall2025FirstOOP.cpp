@@ -2,12 +2,26 @@
 //
 using namespace std;
 #include <iostream>
+#include "Student.h"
 
 
 int main()
 {
-    cout << "Hello World!\n";
+   //cout << "Hello World!\n";
+
+    Student student1;// object from class Student
+    Student student2;
+
+    student1.setFirstName("Steve");
+    student1.setLastName("Jobs");
+    student1.setStudentID("123456");
+
+    student1.printStudentInfo();
+
+    
 }
+
+
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
 // Debug program: F5 or Debug > Start Debugging menu
